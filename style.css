@@ -1,0 +1,446 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+/* navbar section */
+.navbar{
+    background-color: #fff;
+    box-shadow: 4px 0 20px -10px rgba(0, 0, 0, 0.2);
+    padding: 15px !important;
+}
+.navbar-section .navbar h1 .navbar-brand{
+    font-size: 3rem ;
+    font-weight: 500;
+    line-height: 1.2;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+.navbar-section .navbar-nav .nav-item .nav-link.active{
+    color: #4285f4;
+    display: inline-block;
+    padding: 15px 20px;
+}
+.navbar-section .navbar-nav .nav-item .nav-link{
+    padding: 15px 20px;
+    color: #000;
+    display: inline-block;
+    text-decoration: none !important;
+}
+.navbar-section .navbar-nav .nav-item .nav-link:hover{
+    color: #4285f4;
+}
+.navbar .nav-item .dropdown-menu{
+    display: block;
+    border-top: 2px solid #4285f4;
+    margin-top: 20px;
+    top: 150%;
+    opacity: 0;
+    visibility: hidden;
+    transition: .5s;
+    text-align: left;
+    box-shadow: 0 2px 10px -2px rgba(0, 0, 0, 0.1);
+    border-left: 1px solid #edf0f5;
+    border-right: 1px solid #edf0f5;
+    border-bottom: 1px solid #edf0f5;
+    background: #fff;
+    padding: 0px 0;
+}
+.navbar .nav-item:hover .dropdown-menu{
+    top: 100%;
+    visibility: visible;
+    transition: .5s;
+    opacity: 1;
+}
+/* Navbar Section */
+
+/* header section */
+.header-section{
+    padding-top: 250px;
+}
+.header-text h1{
+    color: #000;
+    font-weight: 700;
+    font-size: 3.5rem;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+.header-text p{
+    color: #6c757d;
+    font-size: 1rem;
+    font-weight: 300;
+}
+.header-text .btn-one{
+     border-width: 2px;
+    background: #4285f4;
+    border-color: #4285f4;
+    color: #fff;
+    box-shadow: 0 4px 20px -5px rgba(66, 133, 244, 0.4);
+    font-size: 16px;
+    border-radius: 30px;
+    padding: 10px 30px;
+    text-decoration: none;
+    transition: .3s all ease;
+}
+/* header section */
+/* imagin section */
+.imagine-section{
+    padding-top: 120px;
+}
+.imagine-text h2{
+    color: #000;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+.imagine-text p{
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+}
+.main-box{
+    padding: 30px;
+    background: #f1f1f1;
+    border-radius: 5px;
+    transition: .3s all ease;
+    position: relative;
+    top: 0;
+    margin-bottom: 4em;
+    text-align: center;
+    padding-top: 50px;
+}
+.main-box .box-text h3{
+    font-size: 18px;
+    color: #000;
+    transition: .3s all ease;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.box-text p{
+    font-weight: 300;
+    transition: .3s all ease;
+    margin-bottom: 1rem;
+}
+.box-text p a{
+    text-decoration: none;
+    transition: .3s all ease;
+}
+.main-box .circle-box{
+    position: absolute;
+    transform: translateX(-50%);
+    left: 50%;
+    top: -50px;
+}
+.icon-circle{
+    width: 80px;
+    height: 80px;
+    position: relative;
+    border-radius: 50%;
+    display: inline-block;
+    background-color: #4285f4;
+    box-shadow: 0 4px 20px -5px rgba(66, 133, 244, 0.4);
+}
+.icon-circle i{
+    font-size: 2rem;
+    color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.top{
+    padding-top: 80px;
+}
+.main-box:hover {
+    background-color: #4285f4;
+    color: #fff; 
+    transition: .3s all ease;
+}
+
+.main-box:hover .box-text h3,
+.main-box:hover .box-text p,
+.main-box:hover .box-text a {
+    color: #fff !important;
+}
+.main-box:hover .icon-circle {
+    background-color: #fff;
+    transition: .3s all ease;
+}
+
+.main-box:hover .icon-circle i {
+    color: #4285f4;
+}
+/* imagin section */
+/* communicate section */
+.communicate-section{
+    padding-top: 120px;
+}
+.communicate-text h2{
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 30px;
+    color: #000 !important;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    line-height: 1.2;
+}
+.side-box{
+    border-radius: 4px;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-left: 10px solid #4285f4;
+    box-shadow: 0 5px 15px -2px rgba(0, 0, 0, 0.1);
+}
+.rounded-circle{
+ border-radius: 50% !important;
+}
+.img-fluid{
+    width: 50px;
+}
+.side-box .rounded-text{
+    padding-right: 4px !important;
+}
+.side-box p{
+    font-style: italic;
+}
+/* communicate section */
+/* about us section */
+.about-us-section{
+    padding-top: 120px;
+}
+.bg-light{
+    background: #f6f6f6;
+    padding: 2.5em 0;
+}
+.about-us-text h2{
+    color: #000;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    line-height: 1.2;
+}
+.about-us-text-one h2{
+    color: #000 !important;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-weight: 700 !important;
+}
+.tick-box{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.tick-box li i{
+    color: #8bc34a;
+    font-size: 20px;
+}
+.tick-box li{
+     margin-bottom: 15px;
+    line-height: 1.5;
+}
+.about-us-section .btn-two{
+     border-width: 2px;
+    background: #4285f4;
+    border-color: #4285f4;
+    color: #fff;
+    box-shadow: 0 4px 20px -5px rgba(66, 133, 244, 0.4);
+    font-size: 16px;
+    border-radius: 30px;
+    padding: 10px 30px;
+    text-decoration: none;
+    transition: .3s all ease;
+}
+/* about us section */
+/* our team section */
+.our-team-section{
+    padding-top: 120px;
+}
+.our-team-section h2{
+    color: #000;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+.our-team-section p{
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+}
+.person-text h2{
+    color: #000;
+    font-size: 18px;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.person-text span{
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    font-size: 12px;
+    font-weight: 700;
+    color: #4285f4;
+}
+.person-text p{
+    margin-bottom: 1rem;
+}
+/* our team section */
+/* Testimonial Section */
+.testimonial-section{
+    padding-top: 120px;
+}
+.testimonial-text h2{
+    color: #000;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    line-height: 1.2;
+}
+.shadow{
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+.carousel-text{
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    font-style: italic;
+    color: gray;
+}
+.carousel-text{
+    padding-top: 20px;
+}
+.text-black-one{
+    color: #000 !important;
+    margin-bottom: 1rem;
+    font-size: 16px;
+    font-weight: 600;
+}
+/* Testimonial Section */
+/* Blog Post Section */
+.blog-post-section{
+    padding-top: 120px;
+}
+.blog-text h2{
+    color: #000;
+    font-size: 40px;
+    font-weight: 700;
+}
+.blog-text-one h2{
+    color: #000;
+    font-size: 20px;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+.blog-text-one h2 a{
+    text-decoration: none;
+    color: #000;
+    font-size: 30px;
+}
+.date-box{
+    color: #b3b3b3;
+    font-size: 14px;
+}
+.date-box a{
+    color: #4285f4;
+    text-decoration: none;
+}
+.blog-text-one p{
+    margin-bottom: 1rem;
+}
+.blog-text-one p a{
+    text-decoration: none;
+}
+/* Blog Post Section */
+/* Contact Section */
+.contact-section{
+    padding-top: 120px;
+}
+.hero-pic{
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    padding: 2.5em 0;
+}
+.hero-pic.overlay-one::before{
+    position: absolute;
+    content: "";
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    opacity: .7;
+    background: linear-gradient(to right, #4286f4 0%, #42e2f4 100%);
+}
+.contact-text h2{
+    color: #fff;
+    font-weight: 700;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    line-height: 1.2;
+    font-size: 40px;
+}
+.contact-text {
+    position: relative;
+    z-index: 2;
+}
+.bg-white{
+    background-color: #fff !important;
+}
+.container, .contact-text, .main-from-box {
+    position: relative;
+    z-index: 2;
+}
+.main-from-box h2{
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 1.5rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: #000 !important;
+}
+.text-black{
+    color: #000;
+}
+label{
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+.form-control{
+    height: 43px;
+    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #495057;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    display: block;
+    width: 100%;
+}
+.btn-three{
+    border-width: 2px;
+    background: #4285f4;
+    border-color: #4285f4;
+    color: #fff;
+    box-shadow: 0 4px 20px -5px rgba(66, 133, 244, 0.4);
+    font-size: 16px;
+    border-radius: 30px;
+    padding: 10px 30px;
+    border: none;
+}
+.footer-section p{
+    color: gray;
+}
+.footer-section p a{
+    text-decoration: none !important;
+    color: #4285f4;
+}
+/* Contact Section */
